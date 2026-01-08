@@ -1,0 +1,23 @@
+.listViewport {
+  height: 750px;
+  width: 615px;
+  overflow-y: auto;
+  position: relative;
+  background: #fff;
+  border-radius: 20px;
+  margin: 0 auto;
+}
+
+.listTotalArea {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.listItem {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
